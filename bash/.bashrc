@@ -143,3 +143,8 @@ function minutes()
 if [ -f "$HOME/.bashrc_local" ]; then
 	source "$HOME/.bashrc_local"
 fi
+
+if [ -d "$HOME/bin" ]; then
+    PATH="$PATH:$HOME/bin"
+fi
+
